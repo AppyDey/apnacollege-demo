@@ -1,4 +1,4 @@
 # apnacollege-demo
 1st repo
 <br>
-author- Ankita
+author- Ankita Dey
